@@ -157,6 +157,7 @@ Learning ECMAScript 6 - Narayan Prusty
 ***
 
 Books recommended for JS in other answers
+https://jsbooks.revolunet.com/
 
 I would like to leave a link to Kevin Genus's answer to What are some good books on JavaScript and its framework? (https://www.quora.com/What-are-some-
 good-books-on-JavaScript-and-its-framework/answer/Kevin-Genus)
