@@ -186,6 +186,12 @@ JavaScript Web Applications by Alex MacCaw
 
 Javascript in Ten Minutes
 
+ High Performance JavaScript by Nicholas Zakas
+
+ JavaScript Patterns by Stoyan Stefanov:
+
+Programming JavaScript Applications
+
 JavaScript & DHTML Cookbook
 
 Thinking in Javascript
