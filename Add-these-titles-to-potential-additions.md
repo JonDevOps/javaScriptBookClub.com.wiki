@@ -48,6 +48,8 @@ JavaScript Notes For Professionals
 
 Learning JavaScript Design Patterns
 
+The Principles of Object-Oriented JavaScript
+
 Extreme programming
 
 Speaking JavaScript
