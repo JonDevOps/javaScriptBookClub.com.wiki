@@ -20,7 +20,7 @@ reddits favorite js book picks https://redditfavorites.com/product_categories/ja
 
 Maybe:
 
-Headfirst JavaScript
+**Headfirst JavaScript
 
 P1xt
 
