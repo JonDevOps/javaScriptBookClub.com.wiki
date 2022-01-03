@@ -212,6 +212,12 @@ Learn JavaScript free book (https://gitbookio.gitbooks.io/javascript/ (https://g
 Beginning JavaScript And CSS Development with jQuery by Richard York
 
 Reginald Brathwaith's JavaScript Along Six
+
+Learning JavaScript Data Structures and Algorithms
+
+Learning Node (server-side JS)
+
+
 ***
 
 Programming books recommended:
