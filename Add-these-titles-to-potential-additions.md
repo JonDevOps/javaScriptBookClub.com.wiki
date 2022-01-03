@@ -248,6 +248,11 @@ project based
 Exercises for Programmers: 57 Challenges to Develop Your Coding Skills
 
 ***
+
+cs books(maybe for a different book club??)
+
+https://teachyourselfcs.com/#programming
+***
 You can keep up with updates here: JavaScript Book Club (https://JavaScriptBookClub.com) and the github kanban here Potential book additions · 
 JonDevOps/javaScriptBookClub (https://github.com/JonDevOps/javaScriptBookClub/projects/1)
 
