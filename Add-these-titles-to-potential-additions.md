@@ -7,7 +7,11 @@ Eloquent JavaScript
 
 YDKJS
 
+js the definitive guide
+
 Js the good parts
+
+headfirst js
 —-
 cool maybes:
 
@@ -19,8 +23,6 @@ reddits favorite js book picks https://redditfavorites.com/product_categories/ja
 ***
 
 Maybe:
-
-**Headfirst JavaScript
 
 P1xt
 
