@@ -12,7 +12,12 @@ Js the good parts
 cool maybes:
 
 mdn
-—-
+***
+
+reddits favorite js book picks https://redditfavorites.com/product_categories/javascript-programming
+
+***
+
 Maybe:
 
 Headfirst JavaScript
@@ -202,10 +207,19 @@ Learn JavaScript free book (https://gitbookio.gitbooks.io/javascript/ (https://g
 
 Beginning JavaScript And CSS Development with jQuery by Richard York
 
+Reginald Brathwaith's JavaScript Along Six
 ***
 
 Programming books recommended:
 
+***
+
+advanced
+
+Secrets of the Javascript Ninja by John Resig
+
+
+ Pro JavaScript Design Patterns
 ***
 
 You can keep up with updates here: JavaScript Book Club (https://JavaScriptBookClub.com) and the github kanban here Potential book additions · 
