@@ -83,6 +83,12 @@ JavaScript Allongé JavaScript Allongé (ES5) (https://leanpub.com/javascript-al
 
 Learning JavaScript Design Patterns
 
+*Effective JavaScript: 68 Specific Ways to Harness the Power of JavaScript 
+
+JavaScript: Novice to Ninja
+
+
+
 Reginald Brathwaith's JavaScript Along Six
 
 Maintainable JavaScript by Nicholas C. Zakas
@@ -94,6 +100,10 @@ Javascript in Ten Minutes
 JavaScript & DHTML Cookbook
 
 Thinking in Javascript
+
+human javascript
+
+
 
 Javascript For Cats
 
@@ -233,6 +243,11 @@ Secrets of the Javascript Ninja by John Resig
  Pro JavaScript Design Patterns
 ***
 
+project based 
+
+Exercises for Programmers: 57 Challenges to Develop Your Coding Skills
+
+***
 You can keep up with updates here: JavaScript Book Club (https://JavaScriptBookClub.com) and the github kanban here Potential book additions · 
 JonDevOps/javaScriptBookClub (https://github.com/JonDevOps/javaScriptBookClub/projects/1)
 
